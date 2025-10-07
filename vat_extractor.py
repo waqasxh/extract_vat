@@ -292,7 +292,7 @@ def main():
     """Main function to run the VAT extractor."""
     parser = argparse.ArgumentParser(description='Extract VAT information from PDF invoices')
     parser.add_argument('--workspace', '-w', 
-                       default=r'd:\Projects\Ecommerce\QBCL\VAT Invoices',
+                       default=os.getcwd(),
                        help='Path to the workspace containing Awasm and EK folders')
     parser.add_argument('--output', '-o', 
                        default='vat_summary.xlsx',
